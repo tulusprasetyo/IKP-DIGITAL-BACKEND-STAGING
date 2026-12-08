@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!src/
+!src/**
+!runtime/
+!runtime/**
+!migrations/
+!migrations/manifest.json
+**/*.private.*
+**/*.key
+**/*.pem
+**/.env*

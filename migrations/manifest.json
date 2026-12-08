@@ -1,0 +1,41 @@
+{
+  "scope": "Supabase PostgreSQL 17.12 Session pooler 5432 verify-full; provider ledger records providerBodySha256",
+  "migrations": [
+    {
+      "version": "001_identity_sessions.sql",
+      "sourceSha256": "8bbfeb4b791336f1220a2d4cbea7217175edfc931a6d9f7420df5ae48b81312d",
+      "file": "bodies/001_identity_sessions.sql.body",
+      "baseCloudSha256": "61509f8256b57f903c8311988cca062f3662179a9fcc89267e6cd77680f64715",
+      "providerBodySha256": "644f31490d842fc8ba596a497dde3b63cac716e5f6331508d011bff3548f6d80"
+    },
+    {
+      "version": "002_content_versions_workflow.sql",
+      "sourceSha256": "043606601e115969ea1b45c1be8e654801726a26ca48613f77a17c209e456a43",
+      "file": "bodies/002_content_versions_workflow.sql.body",
+      "baseCloudSha256": "93d35a15631e529853c36dd8c146a8481f3c58c94439654e75760cb827151bc9",
+      "providerBodySha256": "93d35a15631e529853c36dd8c146a8481f3c58c94439654e75760cb827151bc9"
+    },
+    {
+      "version": "003_media_metadata.sql",
+      "sourceSha256": "24c96ed48c0e5100c097f5b208a4df5efd14b9581d276b03891ba5d9b738f3f6",
+      "file": "bodies/003_media_metadata.sql.body",
+      "baseCloudSha256": "9a302f3be4a1dc82de1cfabcfcc25a81b6212bb4ab6e67efb2f8caec75c8b684",
+      "providerBodySha256": "9a302f3be4a1dc82de1cfabcfcc25a81b6212bb4ab6e67efb2f8caec75c8b684"
+    },
+    {
+      "version": "004_public_projections_permissions.sql",
+      "sourceSha256": "28890a390e48f057b5a84195cdab591ab96790f2e499ec3a4d62ae885289592f",
+      "file": "bodies/004_public_projections_permissions.sql.body",
+      "baseCloudSha256": "218b4963cd9546e19ce14fffe667fa9e2331648919fd7a7882406c5084caa799",
+      "providerBodySha256": "218b4963cd9546e19ce14fffe667fa9e2331648919fd7a7882406c5084caa799"
+    }
+  ],
+  "sharedSecuritySha256": "e47bc9dccd637c6d4b385914133f1482277add63f9136c323d90707b4ff42587",
+  "operationalFiles": {
+    "bootstrap-roles.sql": "21a8b6cf52a28a60a2bec6ba8b84c5314b3d9fe52d8da401313507f435fba3f7",
+    "bootstrap-identity.sql": "de79887b802c646aef2cc531a78c76ff1ca9a2f5c11956a92c53505be5273271",
+    "role-matrix.sql": "989b40213265b82c68553617c6bce26d6879f5049dc117f604e89600d392ed3c",
+    "attach-service-roles.sql": "d1c2a117eb9ebd3885ec4a3270cadbdf3143a18ef0796af2ab4811960868ab79",
+    "post-migration.sql": "84d2f0f24acd174e4c1fbfe3b234da2100109e57cf1fb99b756c0c4250c88996"
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "cap": "auth",
+    "sql": "select ikp_cms_v1.credentials_for_login($1::text)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.session_info($1::text)"
+  },
+  {
+    "cap": "auth",
+    "sql": "select ikp_cms_v1.issue_session($1::uuid,$2::bigint,$3::text,$4::text,$5::text,$6::boolean)"
+  },
+  {
+    "cap": "api",
+    "sql": "select jsonb_build_object('ok',ikp_cms_v1.revoke_session($1::text,$2::text,$3::text) is null)"
+  },
+  {
+    "cap": "auth",
+    "sql": "select jsonb_build_object('ok',ikp_cms_v1.login_failed($1::text,$2::text) is null)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.list_profiles($1::text)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.get_profile($1::text,$2::uuid)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.create_profile($1::text,$2::text,$3::jsonb,$4::jsonb,$5::text)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.update_profile($1::text,$2::text,$3::uuid,$4::integer,$5::jsonb,$6::jsonb,$7::text)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.profile_action($1::text,$2::text,$3::uuid,$4::integer,$5::text,$6::text,$7::jsonb,$8::text)"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cms_v1.profile_history($1::text,$2::uuid,$3::integer,$4::integer)"
+  },
+  {
+    "cap": "reader",
+    "sql": "select ikp_cms_v1.public_profile()"
+  },
+  {
+    "cap": "api",
+    "sql": "select ikp_cloud_v1.take_security_slot($1::text,$2::text)"
+  }
+]

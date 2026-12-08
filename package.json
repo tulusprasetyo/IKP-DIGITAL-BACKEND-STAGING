@@ -1,0 +1,17 @@
+{
+  "name": "ikp-backend-02-staging",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check-dependencies.mjs"
+  },
+  "dependencies": {
+    "pg": "8.16.3"
+  },
+  "version": "0.1.0"
+}
